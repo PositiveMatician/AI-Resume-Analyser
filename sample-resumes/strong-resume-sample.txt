@@ -1,0 +1,26 @@
+JANE SMITH
+Senior Software Engineer
+Email: jane@example.com | GitHub: github.com/janesmith | LinkedIn: linkedin.com/in/janesmith
+
+SUMMARY
+Result-oriented Software Engineer with 6+ years of experience in building scalable web applications. Expert in Java, Spring Boot, and Cloud Architecture.
+
+PROFESSIONAL EXPERIENCE
+
+OMEGA SOLUTIONS | Senior Software Engineer | 2021 – Present
+- Re-architected the core payment gateway, increasing transaction throughput by 45% and reducing latency by 200ms.
+- Led a team of 4 engineers to migrate 20+ microservices to Kubernetes, saving $15k/month in infrastructure costs.
+- Implemented automated CI/CD pipelines using GitLab CI, reducing deployment time from 2 hours to 15 minutes.
+
+ALPHA TECH | Full Stack Developer | 2018 – 2021
+- Developed a real-time data visualization dashboard using React and Spring Boot, used by 500+ daily active users.
+- Optimized SQ queries in the reporting module, resulting in a 60% faster page load speed.
+- Mentored 3 junior developers and conducted code reviews to ensure high-quality standards.
+
+TECHNICAL SKILLS
+- Languages: Java (17+), SQL, JavaScript (ES6+), HTML5, CSS3.
+- Frameworks: Spring Boot, Spring Security, Hibernate, React, Next.js.
+- Tools: Docker, Kubernetes, AWS, Git, Jenkins, Terraform.
+
+EDUCATION
+B.S. in Computer Science | State University | 2018

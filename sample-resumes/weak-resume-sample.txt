@@ -1,0 +1,21 @@
+JOHN DOE
+Email: john@example.com
+Phone: 555-0199
+
+OBJECTIVE
+I want a job as a coder. I am good at computer stuff.
+
+EXPERIENCE
+Company A - Worker (2020-2022)
+- Did some coding.
+- Talked to customers.
+- Fixed bugs.
+
+Company B - Helper (2018-2020)
+- Used a computer.
+- Worked on the website.
+
+SKILLS
+- Microsoft Word
+- Typing
+- Computers

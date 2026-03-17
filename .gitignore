@@ -1,0 +1,30 @@
+# ── Build & IDE ──────────────────────────────────────────────────────────────
+target/
+.idea/
+.vscode/
+*.iml
+.mvn/
+mvnw
+mvnw.cmd
+.DS_Store
+*.class
+*.jar
+*.war
+
+# ── SECURITY: Never commit secrets ───────────────────────────────────────────
+# application.properties may contain the Groq API key — NEVER commit it.
+src/main/resources/application.properties
+
+# Keep the example template (no real secrets inside)
+!src/main/resources/application.properties.example
+
+# ── Runtime data & settings ───────────────────────────────────────────────────
+# data/ holds analysis JSON files and settings.json (may contain API key)
+data/
+
+# Catch-all: any loose JSON at root level
+/*.json
+
+# ── Test artifacts ────────────────────────────────────────────────────────────
+# JUnit/Surefire HTML reports
+target/surefire-reports/
