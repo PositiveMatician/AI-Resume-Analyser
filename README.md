@@ -28,7 +28,7 @@ A powerful desktop application that evaluates your resume against industry stand
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/PositiveMatician/AI-Resume-Analyser.git
    cd resume-analyzer
    ```
 
